@@ -14,6 +14,6 @@
 Inside the file, enter the credentials in the following format (username and password separated by a semicolon ; per line):
 
 Plaintext
-lonna;compass
-admin;password123
-user;letmein2026
+-lonna;compass
+-admin;password123
+-user;letmein2026
