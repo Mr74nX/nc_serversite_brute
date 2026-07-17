@@ -1,4 +1,10 @@
 import os
-import subprocess
+import platform;
+if platform.system().lower() == "linux":
+  print("Welcome")
+else:
+  print("Os Not supported")
+import brute
 os.system("git pull")
-subprocess.run(["python3", "-c", "import brute"])
+
+brute.main()
