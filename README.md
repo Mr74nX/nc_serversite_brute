@@ -3,7 +3,7 @@
 ### 📝 How to Use the Tool
 
 1. **Install and Run the Tool:**
-   First, install and run the tool on your system. Once executed, it will automatically generate a file named `creds-dump.txt`.
+   First, install and run the tool on your system.You can see one file named `creds-dump.txt`.
 
 2. **Configure Your Credentials:**
    You need to add your target usernames and passwords to this file. Open the file using the `nano` text editor by running:
